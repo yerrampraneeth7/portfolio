@@ -1,0 +1,424 @@
+/*Home starts here*/
+* {
+    margin: 0%;
+    font-family: sans-serif;
+}
+
+header {
+    display: flex;
+    height: 30px;
+    width: auto;
+    padding: 50px;
+    justify-content: space-around;
+}
+
+header img{
+    height: 100px;
+    width: 100px;
+}
+
+nav {
+    font-size: 20px;
+    gap: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 16px;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(107, 107, 107);
+}
+
+.middle h2{
+    color: rgb(85, 85, 85);
+    margin-top: 100px;
+    margin-left: 200px;
+    font-size: 30px;
+}
+
+span{
+    color: rgb(125, 42, 232);
+    font-size: 32px;
+    padding-left: 10px;
+}
+
+.middle h3{
+    margin-left: 200px;
+    color: rgb(85, 85, 85);
+    font-size: 27px;
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.middle p{
+    width: 500px;
+    text-align: justify;
+    padding-left: 200px;
+    padding-top: 15px;
+    color: rgb(85, 85, 85);
+    font-family:Geo;
+    font-size: 17px;
+}
+
+button{
+    height: 35px;
+    border: 2px solid rgb(125, 42, 232);
+    background-color: rgb(231, 231, 231);
+    color: rgb(125, 42, 232);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 10px 20px 25px 20px;
+
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    padding-left: 200px;
+    padding-top: 20px;
+}
+
+body{
+    background-color: rgb(231, 231, 231);
+}
+
+.image img {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  margin-left: 200px;
+  margin-top: 50px;
+  box-shadow: 0px 2px 30px rgb(201, 160, 255);
+  padding: 3px;
+}
+
+
+.image img:hover {
+  transform: scale(108%);
+  transition: 2s ease;
+}
+
+
+
+section {
+    display: flex;
+}
+
+button:hover{
+    cursor:pointer;
+    background-color: rgb(125, 42, 232);
+    color: white;
+    transition-duration: 0.5s;
+}
+
+.social-icons img{
+    height: 30px;
+    width: 30px;
+}
+
+.social-icons{
+    margin-left: 200px;
+    display: flex;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+/*Home ends here*/
+/*Hire me starts here*/
+
+.para p{
+    height: auto;
+    width: 800px;
+    text-align: justify;
+    color: rgb(85, 85, 85);
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+    border: 1px solid rgb(125, 42, 232);
+    padding: 10px;
+}
+    
+.para{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.para p:hover{
+    transform: translateY(-2px);
+    transition-duration: 0.1s;
+}
+
+/*Hire me endss here*/
+
+/*About Me starts here*/
+
+    /*Same code as home */
+
+/*About Me ends here*/
+
+/*Projects starts here*/
+
+.pr{
+    height: auto;
+    width:200px;
+    border: 2px solid rgb(248, 247, 247);
+    text-align: center;
+    box-shadow: 0px 2px 20px rgb(215, 189, 252);    
+    padding:  25px 35px 30px;
+    border-radius: 10px;
+    background-color: rgb(240, 238, 238);
+
+}
+
+.projects-page h1{
+    color: #575757;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.pr img{
+    height:110px;
+    width: 200px;
+    border: 1px solid rgb(201, 160, 255);
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px rgb(208, 179, 247); 
+}
+
+.pr a{
+    border: 1px solid rgb(125, 42, 232);
+    background: linear-gradient(135deg, #6f8cff, #feb9fa);
+    color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    padding: 12px 15px;
+    text-decoration: none;
+    
+}   
+
+.pr a:hover{
+    color: rgb(65, 65, 65);
+    transition-duration: 0.7s;
+    background: linear-gradient(135deg, #f7b5f37e,#b5c2fb);
+}
+
+.project-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 90px;
+}
+
+.pr:hover{
+    transform:scale(108%);
+    transition-duration: 1.5s;
+}
+
+.pr p{
+    margin-bottom: 55px;
+    margin-top: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold; 
+}
+
+.pr h1{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/*Projects endss here*/
+
+/*skills starts here*/
+
+.heading h1{
+    text-align: center;
+    margin-top: 30px;
+    color: #575757;
+    font-size: 35px;
+    
+}
+
+.heading h4 {
+  display: flex;
+  justify-content: start;
+  font-size: 27px;
+  margin-top: 50px;
+  color: #a9320e;
+  margin: 60px 0px 20px 120px;
+  
+
+}
+
+.progress-wrapper:hover{
+    transform: scale(108%);
+    transition-duration: 1.2s;
+}
+
+/* Container for all skills */
+.skills-container {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 50px;
+}
+
+/* Wrapper for each skill */
+.progress-wrapper {
+  text-align: center;
+}
+
+/* Circular progress base */
+.progress-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ebeaea;
+  box-shadow: 1px 1px 10px rgb(192, 146, 253);
+
+}
+
+/* Inner hollow circle */
+.progress-circle::before {
+  width: 160px;
+  height: 160px;    
+  content: "";
+  position: absolute;
+  background-color: #f2f2f2;
+  border-radius: 50%;
+}
+
+/* Percentage text (inherits color from parent) */
+.progress-text {
+  position: relative;
+  font-size:  30px;
+  font-weight: bold;
+  color: inherit;
+}
+
+/* Skill name under circle */
+.below-text {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.progress-circle.html {
+  background: conic-gradient(#ff6f91 0% 95%, #e0e0e0 95% 100%);
+  color: #ff6f91;
+}
+
+.progress-circle.css {
+  background: conic-gradient(#4dabf7 0% 85%, #e0e0e0 85% 100%);
+  color: #4dabf7;
+}
+
+.progress-circle.js {
+  background: conic-gradient(#f7df1e 0% 75%, #e0e0e0 75% 100%);
+  color: #f7df1e;
+}
+
+
+.progress-circle.java {
+  background: conic-gradient(#1ef7a0 0% 65%, #e0e0e0 65% 100%);
+  color: #1ef7a0;
+}
+
+
+.progress-circle.python {
+  background: conic-gradient(#f74bda 0% 60%, #e0e0e0 60% 100%);
+  color: #f74bda;
+}
+
+.progress-circle.ps5 {
+  background: conic-gradient(#ff6f91 0% 90%, #e0e0e0 90% 100%);
+  color: #ff6f91;
+}
+
+.progress-circle.ps4 {
+  background: conic-gradient(#4dabf7 0% 100%);
+  color: #4dabf7;
+}
+
+.progress-circle.ps3 {
+  background: conic-gradient(#fc9e5c 0% 95%, #e0e0e0 95% 100%);
+  color: #fc9e5c;
+}
+
+
+.progress-circle.ps2 {
+  background: conic-gradient(#1ef7a0 0% 100%);
+  color: #1ef7a0;
+}
+
+
+.progress-circle.ps1 {
+  background: conic-gradient(#f74bda 0% 90%, #e0e0e0 90% 100%);
+  color: #f74bda;
+}
+
+/*skills ends here*/
+
+/*contact starts here*/
+
+
+.contact-details {
+    display: flex;
+    align-items: center;
+    border: 2px solid rgb(187, 105, 254);
+    height: 30px;
+    width:  400px;
+}
+
+.contact-details h3{
+  color: rgb(85, 85, 85);
+}
+
+.contact-details{
+  padding: 20px;
+  margin: 50px;
+  margin-left: 545px;
+  margin-top: 70px;
+  color: rgb(231, 231, 231);
+
+}
+
+.personal-details h2{
+   text-align: center;
+   margin-top: 30px;    
+   color: #575757;
+    font-size: 30px;
+}
+
+.contact-details p{
+  padding-left: 10px;
+  font-size: 20px;
+}
+
+.contact-details:hover{
+  transform: scale(1.1);
+  transition-duration: 1.5s;
+  background-color: rgb(187, 105, 254);
+}
+
+.personal-details h5{
+  padding: 55px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+i{
+  color: rgb(255, 50, 50);
+}
+
+
+
+/*conatct ends here*/
+
+
